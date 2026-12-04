@@ -6,29 +6,27 @@ I build clean, responsive mobile applications with Flutter and Dart. I am curren
 
 ## Skills
 
-- Flutter and Dart
-- Firebase Authentication and Cloud Firestore
-- REST APIs and JSON
-- Provider state management
-- Localization: Arabic and English
-- Responsive UI and dark mode
-- Git and GitHub
+- **Mobile & UI:** Flutter, Dart, Responsive UI, Material Design, Dark/Light Themes, Localization (`l10n` / `intl`)
+- **Architecture & State Management:** MVVM, Repository & Data-Source Pattern, Provider
+- **Backend & Cloud:** Firebase Authentication, Google Sign-In, Cloud Firestore, SharedPreferences
+- **Networking & Media:** REST APIs, JSON, WebView, Geolocator, `just_audio` & Background Audio, 3D Models
+- **Tools:** Git & GitHub, Android Studio, VS Code, Figma, Postman
 
 ## Featured projects
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Evently](https://github.com/mohamedadel289/evently) | Firebase authentication, events, favorites, localization, theme switching |
-| [Islami App](https://github.com/mohamedadel289/islami_app) | Quran and Hadith content, prayer times API, audio radio, local persistence |
-| [Spaace](https://github.com/mohamedadel289/spaace) | Responsive UI, planet details, assets, and interactive navigation |
+| [Evently](https://github.com/mohamedadel289/evently) | Firebase Auth & Google Sign-In, Firestore CRUD & rules, favorites, AR/EN localization, Light/Dark themes |
+| [News App](https://github.com/mohamedadel289/news_app) | MVVM, Repository & Data-Source abstraction, Provider, REST APIs, search, in-app WebView |
+| [Islami App](https://github.com/mohamedadel289/islami_app) | Quran & Hadith reader, Geolocator prayer times, background Quran radio, SharedPreferences |
+| [Spaace](https://github.com/mohamedadel289/spaace) | Interactive solar-system explorer with 3D planet models (`Flutter 3D Controller`) and custom dark UI |
 | [Tic Tac Toe](https://github.com/mohamedadel289/Tic_Tak_Tok-Game) | Game state, win detection, score tracking, and round feedback |
-| [News App](https://github.com/mohamedadel289/news_app) | News application UI built with Flutter and Dart |
-| [Movies App](https://github.com/ziadabdelmohsen/movies_app_route) | Team project contributed to with Flutter mobile development |
 
 ## Contact
 
 - GitHub: [@mohamedadel289](https://github.com/mohamedadel289)
 - LinkedIn: [Mohamed Adel](https://www.linkedin.com/in/mohamed-adel-32a269217/)
-- Open to: Junior Mobile Developer opportunities
+- Email: [mohamedadelm440@outlook.com](mailto:mohamedadelm440@outlook.com)
+- Open to: Junior Flutter / Mobile Developer opportunities (Cairo / Relocation / Remote)
 
 Thanks for visiting my profile.
