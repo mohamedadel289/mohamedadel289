@@ -25,8 +25,8 @@ I build clean, responsive mobile applications with Flutter and Dart. I am curren
 ## Contact
 
 - GitHub: [@mohamedadel289](https://github.com/mohamedadel289)
-- LinkedIn: [Mohamed Adel](https://www.linkedin.com/in/mohamed-adel-32a269217/)
+- LinkedIn: [Mohamed Adel](https://www.linkedin.com/in/mohamed-adel-abdel-elaty)
 - Email: [mohamedadelm440@outlook.com](mailto:mohamedadelm440@outlook.com)
-- Open to: Junior Flutter / Mobile Developer opportunities (Cairo / Relocation / Remote)
+- Open to: Junior Flutter / Mobile Developer opportunities (Qena, Egypt / Open to Relocation & Remote)
 
 Thanks for visiting my profile.
