@@ -18,6 +18,7 @@ I build clean, responsive mobile applications with Flutter and Dart. I am curren
 | --- | --- |
 | [Evently](https://github.com/mohamedadel289/evently) | Firebase Auth & Google Sign-In, Firestore CRUD & rules, favorites, AR/EN localization, Light/Dark themes |
 | [News App](https://github.com/mohamedadel289/news_app) | MVVM, Repository & Data-Source abstraction, Bloc / Cubit, Provider, Localization (l10n), REST APIs, search, in-app WebView |
+| [Movies App (Team Project)](https://github.com/mohamedadel289/movies_app_route) | Bloc / Cubit & Provider, Dio REST APIs, Firebase Auth, Cloud Firestore watchlists & profiles, localization, responsive UI |
 | [Islami App](https://github.com/mohamedadel289/islami_app) | Quran & Hadith reader, Geolocator prayer times, background Quran radio, SharedPreferences |
 | [Spaace](https://github.com/mohamedadel289/spaace) | Interactive solar-system explorer with 3D planet models (`Flutter 3D Controller`) and custom dark UI |
 | [Tic Tac Toe](https://github.com/mohamedadel289/Tic_Tak_Tok-Game) | Game state, win detection, score tracking, and round feedback |
