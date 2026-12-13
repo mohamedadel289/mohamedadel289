@@ -17,11 +17,11 @@ I build clean, responsive cross-platform mobile apps with Flutter and Dart. I us
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Evently – Event Planner](https://github.com/mohamedadel289/evently) | Firebase Auth & Google Sign-In, Firestore CRUD & security rules, favorites, AR/EN localization, Light/Dark themes |
-| [News Reader App](https://github.com/mohamedadel289/news_app) | MVVM, Repository & Data-Source abstraction, Bloc / Cubit, Provider, localization, REST APIs, search, in-app WebView |
-| [Movies Catalog App (Team Project)](https://github.com/mohamedadel289/movies_app_route) | Team work with Git branches & PRs, Bloc / Cubit & Provider, Dio REST APIs, Firebase Auth, Firestore watchlists & profiles |
-| [Islami – Quran App](https://github.com/mohamedadel289/islami_app) | Quran & Hadith reader, Geolocator prayer times, background Quran radio, SharedPreferences |
-| [Spaace – Solar System Explorer](https://github.com/mohamedadel289/spaace) | Interactive solar-system explorer with 3D planet models (`Flutter 3D Controller`) and custom dark UI |
+| [Evently – Event Planner](https://github.com/mohamedadel289/evently-event-planner) | Firebase Auth & Google Sign-In, Firestore CRUD & security rules, favorites, AR/EN localization, Light/Dark themes |
+| [News Reader App](https://github.com/mohamedadel289/news-reader-app) | MVVM, Repository & Data-Source abstraction, Bloc / Cubit, Provider, localization, REST APIs, search, in-app WebView |
+| [Movies Catalog App (Team Project)](https://github.com/mohamedadel289/movies-catalog-app) | Team work with Git branches & PRs, Bloc / Cubit & Provider, Dio REST APIs, Firebase Auth, Firestore watchlists & profiles |
+| [Islami – Quran App](https://github.com/mohamedadel289/islami-quran-app) | Quran & Hadith reader, Geolocator prayer times, background Quran radio, SharedPreferences |
+| [Spaace – Solar System Explorer](https://github.com/mohamedadel289/spaace-solar-system) | Interactive solar-system explorer with 3D planet models (`Flutter 3D Controller`) and custom dark UI |
 
 ## Contact
 
