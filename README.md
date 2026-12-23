@@ -31,5 +31,6 @@ I build clean, responsive cross-platform mobile and web apps with Flutter and Da
 
 - Portfolio: [mohamedadel289.github.io](https://mohamedadel289.github.io)
 - LinkedIn: [Mohamed Adel](https://www.linkedin.com/in/mohamed-adel-abdel-elaty)
+- WhatsApp: [@mohamedadel8887](https://wa.me/mohamedadel8887?s=t)
 - Email: [mohamed.adel.abdel.elaty@gmail.com](mailto:mohamed.adel.abdel.elaty@gmail.com)
 - Open to: Junior Flutter / Mobile Developer roles (Qena, Egypt / Open to Relocation & Remote)
